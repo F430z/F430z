@@ -2,7 +2,7 @@
 
 ### Hi, I'm F430z. I build Minecraft plugins, server setups and Discord bots.
 
-Paper and Folia 26.2. Everything works from menus, everything is configurable in plain YAML, and nothing can be duped.
+Paper and Folia 26.2, any kind of system: SMP, minigames, RP, factions, skyblock, prison, events, or something nobody has done yet. Everything works from menus, everything is configurable in plain YAML, and nothing can be duped.
 
 **Portfolio and prices:** https://f430z.github.io
 **Discord:** `F4.30`
